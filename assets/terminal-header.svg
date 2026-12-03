@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236">
+  <title>WH0AM1769 — ENGINEERING THE UNKNOWN</title>
+  <rect width="840" height="236" rx="12" fill="#0d1117"/>
+  <path d="M18 37H822" stroke="#273831"/>
+  <g font-family="ui-monospace, monospace" fill="#8b949e">
+    <text x="22" y="25" font-size="14">wh0am1769@reality:~</text>
+    <g text-anchor="middle">
+      <text x="420" y="76" font-size="15" letter-spacing="5" fill="#45f5a1">SYSTEM ONLINE</text>
+      <text x="420" y="141" font-size="62" font-weight="bold" fill="#45f5a1">WH0AM1769</text>
+      <text x="420" y="178" font-size="20" letter-spacing="3">ENGINEERING THE UNKNOWN</text>
+    </g>
+  </g>
+  <path d="M244 205H596" stroke="#45f5a1" opacity=".35"/>
+</svg>
